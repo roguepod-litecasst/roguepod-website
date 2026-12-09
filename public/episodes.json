@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-11-25T19:59:03.709Z",
-  "episodeCount": 56,
+  "generatedAt": "2026-12-09T19:45:06.814Z",
+  "episodeCount": 57,
   "episodes": [
+    {
+      "slug": "dicey-dungeons",
+      "title": "Dicey Dungeons",
+      "publishedAt": "Wed, 09 Dec 2026 10:00:00 GMT",
+      "number": 57,
+      "duration": "1h 45m",
+      "link": "https://shows.acast.com/roguepod-litecast/episodes/6b189252fa0ed5bc97633fb3",
+      "embed": "https://embed.acast.com/670c223adf4dd6f896322012/6b189252fa0ed5bc97633fb3",
+      "audio": "https://sphinx.acast.com/p/open/s/670c223adf4dd6f896322012/e/6b189252fa0ed5bc97633fb3/media.mp3",
+      "apple": "https://podcasts.apple.com/us/podcast/dicey-dungeons/id1774367401?i=1000806537912",
+      "art": "/episode-art/dicey-dungeons.webp",
+      "share": "/episode-share/dicey-dungeons.jpg",
+      "blurb": "A Podcast Review of Dicey Dungeons: This week we kick off DICEmber with one of the OGs of the dice-roguelite subgenre, Dicey Dungeons! Danny's played it before but it's been half a decade - how will it hold up?",
+      "blocks": [
+        {
+          "text": "A Podcast Review of Dicey Dungeons: This week we kick off DICEmber with one of the OGs of the dice-roguelite subgenre, Dicey Dungeons! Danny's played it before but it's been half a decade - how will it hold up?",
+          "list": false
+        },
+        {
+          "text": "This episode we start our theme month of dice-related roguelites (or more specifically, roguelites with \"dice\" directly in the name) with maybe(?) the original in the subgenre, Dicey Dungeons! In Dicey Dungeons you create a load-out of equipment which enables you to apply your dice to different abilities. The enemies have the same construction as you do, and you progress through floors with a handful of combat encounters to gain experience (unlock more dice and health) and recover your HP. Lots of different characters and a well-developed difficulty system (six \"episodes\" for each character to beat) give the game some good replayability if the core gameplay is working for you.",
+          "list": false
+        },
+        {
+          "text": "While we ultimately felt like the combat encounters felt a little bland, it's pretty obvious how best to optimally apply your dice given the available equipment, we were charmed by the sheer amount of equipment and the character variety built into this game. It's nice when characters really play differently from one another and force you to engage with the same enemies differently. That said, the game felt a bit repetitive at times and neither of us felt compelled to really grind through the difficulties. Worth taking a look at for fans of deckbuilders (it feels similar to one even if it isn't a 1:1 comparison) but I wouldn't expect a \"Slay the Spire\" level of complexity. Still, overall a fun one and we had a good time covering it.",
+          "list": false
+        }
+      ]
+    },
     {
       "slug": "streets-of-rogue",
       "title": "Streets of Rogue",
